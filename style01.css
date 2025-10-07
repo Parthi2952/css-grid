@@ -1,0 +1,50 @@
+ *{
+    margin: 0;
+    padding: 0;
+  }
+  .grid-container{
+    display: grid;
+    background-color: blue;
+    grid-template-columns: 250px 250px 250px;
+    border: red  solid 4px;
+    grid-gap: 10px;
+    justify-content: center;
+    padding: 50px;
+    margin: 50px;
+}
+.grid-container1{
+  display: grid;
+    background-color: red;
+    grid-template-rows: auto auto auto ;
+    border: blue  solid 4px;
+    grid-gap: 10px;
+    padding: 50px; 
+    margin: 30px;
+    column-gap: 5px white;
+}
+.child{
+background-color:red;
+text-align: center;
+border:rgb(157, 90, 3) solid 8px;
+padding:20px;
+}
+.child1{
+background-color: aqua;
+}
+.child2{
+background-color: brown;
+height: 100px;
+}
+.child3{
+background-color: violet;
+}
+.child14{
+background-color: greenyellow;
+}
+.child5{
+background-color: sandybrown;
+height: 100px;
+}
+.child6{
+background-color: gold;
+}

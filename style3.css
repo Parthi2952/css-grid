@@ -1,0 +1,45 @@
+
+.griditems{
+    display: grid;
+    background-color: aqua;
+    grid-template-columns: 250px 250px 250px ;
+    border: red  solid 4px;
+    grid-gap: 10px;
+    justify-content: center;
+    padding: 50px;
+    margin: 50px;
+}
+.Items{
+        font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', 'Geneva',' Verdana', 'sans-serif';
+        display: grid;    
+        text-align: center;
+        border:rgb(170, 150, 124) solid 8px;
+        padding:20px;
+  
+}
+.Items1{
+    background-color: antiquewhite;
+    grid-column: span 2;
+}
+.Items2{
+    background-color: brown;
+    grid-row: 1/span 2;
+}
+.Items3{
+    background-color: sandybrown;
+    grid-area: 4/3;
+    
+}
+.Items4{
+    background-color: greenyellow;
+    justify-content: center;
+}
+.Items5{
+    background-color: blueviolet;
+    align-self: end;
+}
+.Items6{
+    background-color: aquamarine;
+    order:-1;
+}
+
